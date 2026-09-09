@@ -4,11 +4,3 @@ monday = {
     location = "centralindia"
   }
 }
-
-mon = {
-  stg1 = {
-    name                    = "stgkahani"
-    resource_group_name     = "kahani"
-    resource_group_location = "centralindia"
-  }
-}
